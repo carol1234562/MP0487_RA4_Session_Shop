@@ -3,7 +3,7 @@ session_start();
 
 if (isset($_POST['username'])) {
     $_SESSION['user'] = $_POST['username'];
-    $_SESSION['user'] = $_POST['password'];
+    $_SESSION['password'] = $_POST['password'];
     $_SESSION['cart'] = [];
     header("Location: shop.php");
     exit;
@@ -140,7 +140,7 @@ if (isset($_POST['username'])) {
             <div class="form-group">
                 <label for="username">Username</label>
                 <input type="text" id="username" name="username" placeholder="Enter your username" required>
-                <input type="text" id="password" name="password" placeholder="Enter your password" required>
+                <input type="password" id="password" name="password" placeholder="Enter your password" required>
             </div>
             <button type="submit">Sign In</button>
         </form>
