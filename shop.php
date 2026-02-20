@@ -1,7 +1,7 @@
 <?php
 session_start();
 
-if (!isset($_SESSION['user'])) {
+if (!isset($_SESSION['user'] ) ) {
     header("Location: login.php");
     exit;
 }
@@ -45,6 +45,7 @@ if (isset($_POST['product'])) {
         $_SESSION['stock'][$product]--;
     }
 }
+
 
 // Calculate total price
 $totalPrice = 0;

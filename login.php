@@ -72,7 +72,7 @@ if (isset($_POST['username'])) {
             font-size: 0.95em;
         }
 
-        input[type="text"] {
+        input[type="text"], [type = "password"] {
             width: 100%;
             padding: 12px 15px;
             border: 2px solid #e0e0e0;
